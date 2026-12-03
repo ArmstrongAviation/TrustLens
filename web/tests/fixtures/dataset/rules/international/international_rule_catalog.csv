@@ -1,0 +1,5 @@
+rule_id,jurisdiction,instrument_type,title,cited_provisions,effective_date,territorial_scope,binding_level,official_url,source_format,version_date,retrieval_paths,provenance_paths,retrieval_role,retrieval_status
+cn_fixture_law,CN,statute,Fixture Chinese Law,Article 1,2021-04-29,PRC (mainland),binding law,https://example.com,HTML,2021-04-29,rules/china_laws/fixture_law.html,,fixture law,include
+us_fixture_rule,US,regulation,Fixture US Rule,Section 1,2024-10-21,US,binding regulation,https://example.com,XML,2026-09-23,rules/international/fixture_rule.xml,,fixture rule,include
+eu_fixture_act,EU,directive,Fixture EU Directive,Article 5,2005-05-12,EU,EU directive; national implementation required,https://example.com,XHTML,2025-06-01 manifestation,rules/international/fixture_eu.xml|rules/international/fixture_eu.pdf,rules/international/fixture_eu_prov.html,fixture directive,include_with_scope
+intl_date_non_iso,US,statute,Non-ISO Date Fixture,Section 5,1914 (as amended),US,binding statute,https://example.com,HTML,USCODE-2024,rules/international/fixture_noniso.html,,non-ISO date fixture,include

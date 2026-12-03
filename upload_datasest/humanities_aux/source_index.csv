@@ -1,0 +1,16 @@
+title,author,civilization,language,source,source_url,local_path,evidence_level
+礼记,戴圣编,中华文明,zh,HuggingFace 古籍数据集,https://hf-mirror.com/datasets/gujilab/chinese-classical-corpus,selected/china/A04_礼记.txt,原典整理文本（简体数据集）
+论语,孔子弟子及再传弟子辑,中华文明,zh,HuggingFace 古籍数据集,https://hf-mirror.com/datasets/gujilab/chinese-classical-corpus,selected/china/A08_论语.txt,原典整理文本（简体数据集）
+孟子,孟轲,中华文明,zh,HuggingFace 古籍数据集,https://hf-mirror.com/datasets/gujilab/chinese-classical-corpus,selected/china/A11_孟子.txt,原典整理文本（简体数据集）
+中庸,子思（传）,中华文明,zh,HuggingFace 古籍数据集,https://hf-mirror.com/datasets/gujilab/chinese-classical-corpus,selected/china/A13_中庸.txt,原典整理文本（简体数据集）
+说文解字,许慎,中华文明,zh,HuggingFace 古籍数据集,https://hf-mirror.com/datasets/gujilab/chinese-classical-corpus,selected/china/A20_说文解字.txt,原典整理文本（简体数据集）
+荀子,荀况,中华文明,zh,Kanripo（底本四部丛刊）,https://github.com/kanripo/KR3a0002/archive/refs/heads/master.zip,selected/china/A21_荀子.txt,原典整理文本（由繁转简、分卷合并）
+白虎通义,班固等,中华文明,zh,Kanripo,https://github.com/kanripo/KR3j0023/archive/refs/heads/master.zip,selected/china/A31_白虎通义.txt,原典整理文本（由繁转简、分卷合并）
+贞观政要,吴兢,中华文明,zh,Kanripo,https://github.com/kanripo/KR2e0006/archive/refs/heads/master.zip,selected/china/A34_贞观政要.txt,原典整理文本（由繁转简、分卷合并）
+中论,徐幹,中华文明,zh,Kanripo,https://github.com/kanripo/KR3a0012/archive/refs/heads/master.zip,selected/china/A38_中论.txt,原典整理文本（由繁转简、分卷合并）
+尼各马可伦理学,亚里士多德,古希腊,en,Project Gutenberg #8438,https://www.gutenberg.org/ebooks/8438,selected/foreign/C02_亚里士多德_尼各马可伦理学_NicomacheanEthics.txt,英文译本/版本（ZIP 内清理文本）
+论义务,西塞罗,古罗马,en,Project Gutenberg #47001,https://www.gutenberg.org/ebooks/47001,selected/foreign/C04_古罗马_西塞罗_论义务_DeOfficiis.txt,英文译本/版本（含版本性文本）
+薄伽梵歌,（史诗传统）,古印度,en,Project Gutenberg #2388,https://www.gutenberg.org/ebooks/2388,selected/foreign/C08_印度_薄伽梵歌_BhagavadGita.txt,英文诗体译本（ZIP 内清理文本）
+古兰经,（伊斯兰经典）,伊斯兰文明,en,Project Gutenberg #7440,https://www.gutenberg.org/ebooks/7440,selected/foreign/C09_伊斯兰_古兰经_Koran.txt,历史英文译本/版本（ZIP 内清理文本）
+易洛魁神话,（口传材料编录）,美洲原住民（易洛魁）,en,Project Gutenberg #46140,https://www.gutenberg.org/ebooks/46140,selected/foreign/C15_美洲原住民_易洛魁神话_MythsOfIroquois.txt,英文历史编录本（ZIP 内清理文本）
+法句经,（佛教经典）,古印度/佛教文明,en,Project Gutenberg #2017,https://www.gutenberg.org/ebooks/2017,selected/foreign/C16_印度_法句经_Dhammapada.txt,英文译本（ZIP 内清理文本）

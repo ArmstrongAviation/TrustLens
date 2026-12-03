@@ -1,0 +1,58 @@
+TrustLens public data snapshot · 来源与再利用说明
+
+Project code is distributed under MIT. The law and humanities text retrieved by that code has the source-specific terms below. TrustLens maintains a local versioned index for education. Every returned legal item has its original source identity and location. No source institution endorses this project.
+
+法律资料
+
+中国法律原文使用课堂项目存档的国家市场监督管理总局、国家互联网信息办公室等官方页面。收录广告法、反不正当竞争法、民法典、消费者权益保护法和个人信息保护法。所选法律文件及官方正式译文的范围见《中华人民共和国著作权法》第五条。网站其他内容的权利独立于法律文件。
+https://www.ncac.gov.cn/xxfb/flfg/flfg_532/202103/t20210309_50530.html
+
+EU legal acts are attributed to the European Union, © European Union. Sources include Regulation (EU) 2024/1689, Directive 2005/29/EC and Regulation (EU) 2016/679 as recorded in EUR-Lex / the Publications Office. TrustLens parsed and indexed those snapshots for searchable passages. Refer to each original Official Journal instrument for the authoritative text. EUR-Lex reuse notice:
+https://eur-lex.europa.eu/content/legal-notice/legal-notice.html?locale=en
+
+U.S. statutory, regulatory and agency materials come from GovInfo, eCFR, the Federal Trade Commission and NIST. NIST AI RMF 1.0, the Playbook and the Generative AI Profile are presented as technical guidance. The public corpus contains indexed text and metadata. Rights in separately credited third-party materials remain with their holders.
+https://uscode.house.gov/us/usc/t17/s105/
+https://www.govinfo.gov/
+https://www.ecfr.gov/
+https://www.ftc.gov/legal-library/browse/ftc-policy-statement-regarding-advertising-substantiation
+https://www.nist.gov/itl/ai-risk-management-framework
+https://www.nist.gov/open/license
+
+人文资料 · 9 部中华经典
+
+A04 礼记、A08 论语、A11 孟子、A13 中庸、A20 说文解字取自 gujilab 的 Chinese Classical Corpus 整理本。数据集标明其结构化整理为 CC0 1.0，数据卡另列底层来源。TrustLens 将相应本地版本切分为带定位的片段。
+https://huggingface.co/datasets/gujilab/chinese-classical-corpus
+https://creativecommons.org/publicdomain/zero/1.0/
+
+A21 荀子、A31 白虎通义、A34 贞观政要、A38 中论来自 Kanseki Repository（漢籍リポジトリ，Kanripo）贡献者。项目使用的整理本曾合并分卷并由繁转简，公开数据库又对该版本分块、分词和建立索引。四种作品的数字化整理与相应改编按 CC BY-SA 4.0 提供。
+https://github.com/kanripo
+https://github.com/kanripo/KR3a0002
+https://github.com/kanripo/KR3j0023
+https://github.com/kanripo/KR2e0006
+https://github.com/kanripo/KR3a0012
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Humanities texts · six historical English-language editions
+
+The classroom corpus normalized the source files and removed ebook wrapper material. TrustLens provides indexed passages and locations from those editions. The catalog pages give access to the original, unsegmented ebooks and edition credits. Full Project Gutenberg terms are bundled alongside this notice in gutenberg-license.txt and are available at https://www.gutenberg.org/policy/license.
+
+C02 · Aristotle, The Nicomachean Ethics of Aristotle, with an introduction by J. A. Smith · https://www.gutenberg.org/ebooks/8438
+C04 · Cicero, De Officiis, English translation by Walter Miller · https://www.gutenberg.org/ebooks/47001
+C08 · The Bhagavad-Gita, English version by Edwin Arnold · https://www.gutenberg.org/ebooks/2388
+C09 · The Koran (Al-Qur'an), a historical English version · https://www.gutenberg.org/ebooks/7440
+C15 · Erminnie A. Smith, Myths of the Iroquois · https://www.gutenberg.org/ebooks/46140
+C16 · The Dhammapada, translated from Pali by F. Max Müller · https://www.gutenberg.org/ebooks/2017
+
+Local full license: /notices/gutenberg-license.txt
+Publisher’s full text: https://www.gutenberg.org/policy/license
+This eBook is for the use of anyone anywhere in the United States and most other parts of the world at no cost and with almost no restrictions whatsoever. You may copy it, give it away or re-use it under the terms of the Project Gutenberg License included with this eBook or online at www.gutenberg.org. If you are not located in the United States, you'll have to check the laws of the country where you are located before using this ebook.
+
+仅保留出处的两项课堂资料
+
+C21 乌班图比较摘录引用 Kwame Gyekye 等资料和 Desmond Tutu 的现代作品。C23 包含现代圣训英译。小组原始来源表记录了公开再利用条件的限制，本公开库未收入这两份人工摘录的正文。
+https://plato.stanford.edu/entries/african-ethics/
+https://plato.stanford.edu/course-readers.html
+https://sunnah.com/bukhari
+https://sunnah.com/developers
+
+具体版本可查仓库 upload_datasest/humanities_aux/source_index.csv、upload_datasest/rules/international/international_rule_catalog.csv，以及两个 SQLite 的 sources 和 document_metadata 表。

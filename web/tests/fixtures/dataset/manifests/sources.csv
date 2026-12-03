@@ -1,0 +1,6 @@
+layer,source,official_url,local_path,access_method,license_or_reuse_note,status_as_of
+rules,Fixture CN Law,https://example.com/cn,rules/china_laws/fixture_law.html,HTML snapshot,Official public text,2026-09-24
+rules,Fixture US Rule,https://example.com/us,rules/international/fixture_rule.xml,XML snapshot,Official public text,2026-09-24
+rules,Fixture EU,https://example.com/eu1;https://example.com/eu2,rules/international/fixture_eu.xml;rules/international/fixture_eu.pdf,XHTML;PDF,Official public text,2026-09-24
+rules,Fixture NonISO,https://example.com/noniso,rules/international/fixture_noniso.html,HTML snapshot,Official public text,2026-09-24
+rules,Civil Code Pages 1-7,https://example.com/cc1;https://example.com/cc2;https://example.com/cc3;https://example.com/cc4;https://example.com/cc5;https://example.com/cc6;https://example.com/cc7,rules/china_laws/civil_code_2020.html;rules/china_laws/civil_code_2020_p2.html;rules/china_laws/civil_code_2020_p3.html;rules/china_laws/civil_code_2020_p4.html;rules/china_laws/civil_code_2020_p5.html;rules/china_laws/civil_code_2020_p6.html;rules/china_laws/civil_code_2020_p7.html,HTML snapshot,Official public text,2026-09-29

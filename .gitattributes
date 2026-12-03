@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.sqlite binary
+*.db binary
+*.png binary
+*.pdf binary
+/web/tests/fixtures/** -text
+/upload_datasest/** -text

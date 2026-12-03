@@ -1,0 +1,6 @@
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <!-- PROVENANCE_CANARY_metadata — this metadata RDF file must NEVER be indexed for retrieval -->
+  <rdf:Description rdf:about="fixture">
+    <rdf:value>Fixture RDF metadata stub</rdf:value>
+  </rdf:Description>
+</rdf:RDF>

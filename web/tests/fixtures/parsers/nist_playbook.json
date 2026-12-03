@@ -1,0 +1,30 @@
+[
+    {
+        "type":"Govern",
+        "title":"GOVERN 1.1",
+        "category":"GOVERN-1",
+        "description":"Legal and regulatory requirements involving AI are understood, managed, and documented.",
+        "section_about":"Fixture about text for GOVERN 1.1 describing legal and regulatory context.",
+        "section_actions":"* Maintain awareness of applicable legal requirements in this fixture.",
+        "section_doc":"### Organizations can document the following\n- Fixture documentation question?",
+        "section_ref":"FIXTURE_BIBLIOGRAPHY_MUST_NOT_BE_INDEXED [URL](https://example.invalid/ref)",
+        "AI Actors":["Governance and Oversight"],
+        "Topic":["Legal and Regulatory"]
+    },
+    {
+        "type":"Map",
+        "title":"MAP 1.1",
+        "category":"MAP-1",
+        "description":"Intended purposes and uses of the AI system are understood and documented.",
+        "section_about":"Fixture about text for MAP 1.1 covering intended purpose documentation.",
+        "section_actions":"- Document the intended purpose in this fixture.",
+        "section_doc":"",
+        "section_ref":"FIXTURE_BIBLIOGRAPHY_MUST_NOT_BE_INDEXED",
+        "AI Actors":["AI Design"],
+        "Topic":["Context"]
+    },
+    {
+        "title":"",
+        "description":"Entry with no title must be skipped."
+    }
+]
