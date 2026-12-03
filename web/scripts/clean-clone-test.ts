@@ -10,6 +10,13 @@ import path from "node:path";
 import { spawnSync } from "node:child_process";
 import { loadEnvConfig } from "@next/env";
 
+// The caller's .env.local may select a data root. Provider configuration and
+// credentials belong to the caller, while the isolated tests set their own.
+const cloneEnv: NodeJS.ProcessEnv = { ...process.env };
+const appSetting = /^(?:OPENAI_|GROK_|AIZEX_|SCITRACE_|ANTHROPIC_|CLAUDE_|BOCHA_|WEB_SEARCH_|SEMANTIC_|SAMPLE_RETENTION|API_BASE_URL$|PUBLIC_ORIGIN$|TRUST_PROXY$|__NEXT_PROCESSED_ENV$|NODE_ENV$)/i;
+for (const name of Object.keys(cloneEnv)) {
+  if (appSetting.test(name)) delete cloneEnv[name];
+}
 loadEnvConfig(process.cwd());
 
 const PROJECT_ROOT = process.cwd();
@@ -46,7 +53,7 @@ function main(): void {
   const DATA_ROOT = path.resolve(cloneDir, dataRootRaw);
   const npm = process.platform === "win32" ? "npm.cmd" : "npm";
   const env: NodeJS.ProcessEnv = {
-    ...process.env,
+    ...cloneEnv,
     DATA_ROOT,
     RETRIEVAL_DATA_DIR: path.join(cloneDir, ".data", "retrieval"),
     SAMPLE_RETENTION: "disabled",
